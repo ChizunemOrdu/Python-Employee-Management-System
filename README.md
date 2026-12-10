@@ -26,6 +26,15 @@ This project is a command-line application developed using Python. It provides f
 - Search for employees within a particular department.
 - Group employees by department and display their names.
 
+## Python Concepts Applied
+
+- **Dictionaries:** Used to store and manage employee records.
+- **Functions:** Used to organize the application's operations.
+- **Conditional Statements:** Used to handle menu selections and program decisions.
+- **Loops:** Used to maintain the interactive menu system.
+- **Data Manipulation:** Used to update, retrieve, filter, and organize employee information.
+- **Sorting:** Used to arrange employee salaries in ascending and descending order.
+
 ## Technologies Used
 - Python
 
